@@ -7,7 +7,7 @@
 <br/><br/>
 
 <!-- STACK_START -->
-<img src="https://skillicons.dev/icons?i=ts,swift,kotlin,cs,py,css,go,js,html,bash&theme=dark&perline=10" alt="Stack: TypeScript, Swift, Kotlin, C#, Python, CSS, Go, JavaScript, HTML, Bash"/>
+<img src="https://skillicons.dev/icons?i=ts,swift,kotlin,py,css,go,js,html&theme=dark&perline=8" alt="Stack: TypeScript, Swift, Kotlin, Python, CSS, Go, JavaScript, HTML"/>
 <!-- STACK_END -->
 
 <br/><br/>
@@ -23,7 +23,7 @@
 <br/><br/>
 
 <!-- LAST_UPDATED_START -->
-<img src="https://img.shields.io/badge/last_sync-2026--12--09%2008%3A10%20UTC-0d1117?style=flat-square&labelColor=8CFF98&color=0d1117" alt="Last sync: 2026-12-09 08:10 UTC"/>
+<img src="https://img.shields.io/badge/last_sync-2026--12--10%2001%3A49%20UTC-0d1117?style=flat-square&labelColor=8CFF98&color=0d1117" alt="Last sync: 2026-12-10 01:49 UTC"/>
 <!-- LAST_UPDATED_END -->
 
 </div>
