@@ -7,7 +7,7 @@
 <br/><br/>
 
 <!-- STACK_START -->
-<img src="https://skillicons.dev/icons?i=ts,rust,js,swift,css,gradle,html,py,bash&theme=dark&perline=9" alt="Stack: TypeScript, Rust, JavaScript, Swift, CSS, Gradle, HTML, Python, Bash"/>
+<img src="https://skillicons.dev/icons?i=rust,ts,swift,gradle,bash,py&theme=dark&perline=6" alt="Stack: Rust, TypeScript, Swift, Gradle, Bash, Python"/>
 <!-- STACK_END -->
 
 <br/><br/>
@@ -23,7 +23,7 @@
 <br/><br/>
 
 <!-- LAST_UPDATED_START -->
-<img src="https://img.shields.io/badge/last_sync-2026--12--18%2016%3A59%20UTC-0d1117?style=flat-square&labelColor=8CFF98&color=0d1117" alt="Last sync: 2026-12-18 16:59 UTC"/>
+<img src="https://img.shields.io/badge/last_sync-2026--12--19%2002%3A50%20UTC-0d1117?style=flat-square&labelColor=8CFF98&color=0d1117" alt="Last sync: 2026-12-19 02:50 UTC"/>
 <!-- LAST_UPDATED_END -->
 
 </div>
