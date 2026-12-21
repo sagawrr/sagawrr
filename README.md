@@ -7,13 +7,14 @@
 <br/><br/>
 
 <!-- STACK_START -->
-<img src="https://skillicons.dev/icons?i=ts,cs,rust,js,go,css,py,postgres,swift,html,gradle,bash&theme=dark&perline=10" alt="Stack: TypeScript, C#, Rust, JavaScript, Go, CSS, Python, SQL, Swift, HTML, Gradle, Bash"/>
+<img src="https://skillicons.dev/icons?i=ts,go,cs,rust,js,css,py,postgres,swift,html,gradle,bash,java&theme=dark&perline=10" alt="Stack: TypeScript, Go, C#, Rust, JavaScript, CSS, Python, SQL, Swift, HTML, Gradle, Bash, Java"/>
 <!-- STACK_END -->
 
 <br/><br/>
 
 <!-- PROJECT_CARD_START -->
 <img src="assets/projects.svg" width="100%" alt="Active projects in the past 7 days"/>
+<br/><sub>Public: <a href="https://github.com/sagawrr/slimulator">slimulator</a></sub>
 <!-- PROJECT_CARD_END -->
 
 <br/>
@@ -23,7 +24,7 @@
 <br/><br/>
 
 <!-- LAST_UPDATED_START -->
-<img src="https://img.shields.io/badge/last_sync-2026--12--21%2002%3A51%20UTC-0d1117?style=flat-square&labelColor=8CFF98&color=0d1117" alt="Last sync: 2026-12-21 02:51 UTC"/>
+<img src="https://img.shields.io/badge/last_sync-2026--12--21%2020%3A29%20UTC-0d1117?style=flat-square&labelColor=8CFF98&color=0d1117" alt="Last sync: 2026-12-21 20:29 UTC"/>
 <!-- LAST_UPDATED_END -->
 
 </div>
