@@ -158,7 +158,7 @@ text{font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:
 
 <rect y="534" width="1000" height="26" fill="#8CFF98"/>
 <text x="12" y="552" fill="#0d1117" font-weight="700">[agents] 0:claude* 1:codex 2:simulator</text>
-<text x="988" y="552" fill="#0d1117" text-anchor="end">6 active · 49 commits/7d · 0d streak</text>
+<text x="988" y="552" fill="#0d1117" text-anchor="end">6 active · 33 commits/7d · 0d streak</text>
 <rect width="1000" height="560" fill="url(#scan)" opacity=".6"/>
 </g>
 <rect x=".5" y=".5" width="999" height="559" rx="12" fill="none" stroke="#8CFF98" stroke-opacity=".35"/>
