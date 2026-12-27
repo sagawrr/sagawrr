@@ -7,7 +7,7 @@
 <br/><br/>
 
 <!-- STACK_START -->
-<img src="https://skillicons.dev/icons?i=ts,go,cs,js,css,postgres,py,html,bash,swift,java&theme=dark&perline=10" alt="Stack: TypeScript, Go, C#, JavaScript, CSS, SQL, Python, HTML, Bash, Swift, Java"/>
+<img src="https://skillicons.dev/icons?i=go,js,py,c,css,bash,cpp,java,html&theme=dark&perline=9" alt="Stack: Go, JavaScript, Python, C, CSS, Bash, C++, Java, HTML"/>
 <!-- STACK_END -->
 
 <br/><br/>
@@ -24,7 +24,7 @@
 <br/><br/>
 
 <!-- LAST_UPDATED_START -->
-<img src="https://img.shields.io/badge/last_sync-2026--12--27%2003%3A01%20UTC-0d1117?style=flat-square&labelColor=8CFF98&color=0d1117" alt="Last sync: 2026-12-27 03:01 UTC"/>
+<img src="https://img.shields.io/badge/last_sync-2026--12--27%2017%3A33%20UTC-0d1117?style=flat-square&labelColor=8CFF98&color=0d1117" alt="Last sync: 2026-12-27 17:33 UTC"/>
 <!-- LAST_UPDATED_END -->
 
 </div>
